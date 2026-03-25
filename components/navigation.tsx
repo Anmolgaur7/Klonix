@@ -23,10 +23,10 @@ export default function Navigation({ onGetStarted }: NavigationProps) {
         
         <div className="hidden md:flex items-center gap-8">
           {[
-            { label: 'Services', href: '#services' },
-            { label: 'Tech', href: '#tech' },
-            { label: 'Contact', href: '#contact' },
-            { label: 'Blog', href: '#blog' }
+            { label: 'Services', href: '/#services' },
+            { label: 'Tech', href: '/#tech' },
+            { label: 'Contact', href: '/#contact' },
+            { label: 'Blog', href: '/blog' }
           ].map((item, idx) => (
             <motion.a
               key={item.label}

@@ -6,6 +6,7 @@ import Services from '@/components/sections/services';
 import WhyKlonix from '@/components/sections/why-klonix';
 import TechStack from '@/components/sections/tech-stack';
 import Blog from '@/components/sections/blog';
+import Contact from '@/components/sections/contact';
 import Footer from '@/components/sections/footer';
 import Navigation from '@/components/navigation';
 import OnboardingModal from '@/components/onboarding-modal';
@@ -21,6 +22,7 @@ export default function Home() {
       <WhyKlonix />
       <TechStack />
       <Blog />
+      <Contact />
       <Footer />
       <OnboardingModal 
         isOpen={showOnboarding} 

@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Mail, Send } from 'lucide-react';
+import { Mail, Send, Phone } from 'lucide-react';
 import { useState } from 'react';
 
 export default function Contact() {
@@ -117,18 +117,37 @@ export default function Contact() {
           whileInView={{ opacity: 1 }}
           transition={{ delay: 0.3, duration: 0.6 }}
           viewport={{ once: true }}
-          className="mt-16"
+          className="mt-16 grid grid-cols-1 md:grid-cols-2 gap-6"
         >
-          <div className="text-center p-8 rounded-xl border border-border/30 bg-card/50 backdrop-blur-sm hover:border-primary/50 transition">
-            <div className="text-foreground/60 text-sm mb-3">Get in Touch</div>
-            <a 
-              href="mailto:anmolgaur87@gmail.com" 
-              className="text-2xl font-semibold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent hover:opacity-80 transition"
-            >
-              anmolgaur87@gmail.com
-            </a>
-            <p className="text-foreground/60 mt-4">Or use the "Get Started" button to submit your project inquiry</p>
-          </div>
+          {/* Email Card */}
+          <a
+            href="mailto:anmolgaur26@gmail.com"
+            className="group flex flex-col items-center text-center p-8 rounded-xl border border-border/30 bg-card/50 backdrop-blur-sm hover:border-primary/50 hover:bg-card/80 transition-all duration-300"
+          >
+            <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4 group-hover:scale-110 group-hover:bg-primary/20 transition-all duration-300">
+              <Mail className="text-primary" size={24} />
+            </div>
+            <div className="text-foreground/60 text-sm mb-2">Email Us</div>
+            <div className="text-xl sm:text-2xl font-semibold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent group-hover:opacity-80 transition break-all p-2 w-full text-center">
+              anmolgaur26@gmail.com
+            </div>
+            <p className="text-foreground/60 text-sm mt-4">We usually respond within 24 hours</p>
+          </a>
+
+          {/* Phone Card */}
+          <a
+            href="tel:+916230028359"
+            className="group flex flex-col items-center text-center p-8 rounded-xl border border-border/30 bg-card/50 backdrop-blur-sm hover:border-primary/50 hover:bg-card/80 transition-all duration-300"
+          >
+            <div className="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center mb-4 group-hover:scale-110 group-hover:bg-secondary/20 transition-all duration-300">
+              <Phone className="text-secondary" size={24} />
+            </div>
+            <div className="text-foreground/60 text-sm mb-2">Call Us</div>
+            <div className="text-xl sm:text-2xl font-semibold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent group-hover:opacity-80 transition break-all p-2 w-full text-center">
+              +91 6230028359
+            </div>
+            <p className="text-foreground/60 text-sm mt-4">Available Mon-Fri, 9am to 6pm</p>
+          </a>
         </motion.div>
       </div>
     </section>

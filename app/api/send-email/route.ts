@@ -8,7 +8,7 @@ export async function POST(request: Request) {
     // Send email to Klonix (admin)
     await resend.emails.send({
       from: 'Klonix Inquiry <onboarding@resend.dev>',
-      to: 'anmolgaur87@gmail.com',
+      to: 'anmolgaur26@gmail.com',
       subject: `New Project Inquiry from ${name}`,
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">

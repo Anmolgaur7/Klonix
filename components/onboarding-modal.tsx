@@ -75,7 +75,7 @@ export default function OnboardingModal({ isOpen, onClose }: OnboardingModalProp
             className="relative w-full max-w-2xl bg-card/90 backdrop-blur-xl border border-border/30 rounded-2xl overflow-hidden"
           >
             {/* Animated background */}
-            <div className="absolute inset-0 opacity-30">
+            <div className="absolute inset-0 opacity-30 pointer-events-none">
               <div 
                 style={{
                   background: 'radial-gradient(circle at 20% 50%, rgba(0, 198, 255, 0.1) 0%, transparent 50%), radial-gradient(circle at 80% 80%, rgba(123, 47, 247, 0.1) 0%, transparent 50%)',
@@ -88,7 +88,7 @@ export default function OnboardingModal({ isOpen, onClose }: OnboardingModalProp
             <motion.button
               whileHover={{ scale: 1.1 }}
               onClick={onClose}
-              className="absolute top-6 right-6 z-10 p-2 hover:bg-primary/20 rounded-lg transition"
+              className="absolute top-6 right-6 z-50 p-2 hover:bg-primary/20 rounded-lg transition"
             >
               <X size={24} className="text-foreground/70" />
             </motion.button>
